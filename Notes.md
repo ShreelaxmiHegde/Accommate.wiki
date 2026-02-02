@@ -1,13 +1,1 @@
-# Vitest
-
-package.json
-```json
-//
-"scripts": {
-    "test": "vitest",
-    "test:ui": "vitest --ui" 
-  },
-//
-```
-
-*`vitest --ui` for view tests in good formatting.
+- [@testing-library/jest-dom/vitest](https://github.com/testing-library/jest-dom) to match DOM. Ex: `.toHaveTextContent(/logout/i)`
